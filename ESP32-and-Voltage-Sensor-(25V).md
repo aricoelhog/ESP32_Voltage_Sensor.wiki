@@ -1,7 +1,7 @@
 Using ESP32 and Voltage Sensor (25V) to read the voltage of a 30W solar panel. To develop the voltage reading, a direct current Led 12V (1A) was connected directly to the solar panel. The solar panel specifications are illustrated below:
 ![PlacaSolarEspecific](https://github.com/aricoelhog/ESP32_Voltage_Sensor/assets/139346671/c2d94440-c5d4-466c-9814-e4b903eda3a5)
 
-In addition, the sensor was connected in parallel to the lamp. the GND(-) pin of the sensor was connected to the GND pin of the ESP32, VCC(+) to Vin, as it needs a voltage of 5V for correct reading, and the output pin S to the pin GPIO 39 using a voltage divider. ESP32 analog pin supports maximum voltage of 3.3V, so to avoid damage to the microcontroller, connections as illustrated below.
+In addition, the sensor was connected in parallel to the lamp. the GND(-) pin of the sensor was connected to the GND pin of the ESP32, VCC(+) to Vin, as it needs a voltage of 5V for correct reading, and the output pin S to the pin GPIO 39 using a voltage divider. ESP32 analog pin supports maximum voltage of 3.3V, so to avoid damage to the microcontroller, connections as illustrated below:
 ![image](https://github.com/aricoelhog/ESP32_Voltage_Sensor/assets/139346671/69bea32b-c228-44d6-96aa-2915c62dd56e)
 ![Esp32_pin](https://github.com/aricoelhog/ESP32_Voltage_Sensor/assets/139346671/7c8e8af9-2987-4c2b-bd32-ccc3959d4f37)
 
